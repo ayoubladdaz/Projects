@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        body{
+            border:1px solid gray;
+            width:50vw;
+            padding: 10px 40px;
+            border-radius:20px;
+            margin-inline: auto;
+            margin-top: 40px;
+            box-shadow: 0 -6px 0 0 purple;
+        }
+        header h1{
+            font-size:50px;
+            color: purple;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        header p{
+            font-size: 25px;
+            opacity:0.6;
+        }
+        input{
+            width: 380px;
+            padding: 10px 10px;
+            border-radius: 7px;
+        }
+        span{
+            color: red;
+        }
+        label{
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        button{
+            padding: 10px 30px;
+            border-radius: 7px;
+            border: none;
+        }
+        #btn1{
+            background:linear-gradient(to right,blue,lightblue);
+            color: white;
+        }
+        #btn2{
+            background: linear-gradient(to right,rgb(3, 3, 3),gray);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Creer un compte</h1>
+        <p>Choisissez vos identifiants de connexion</p>
+    </header>
+    <main>
+        <form action="#" method="get">
+            <table cellspacing="8">
+                <tr>
+                    <td>
+                        <label for="nom">Nom d'utilisateur<span>*</span></label>
+                         <input type="text" id="nom" placeholder="Ex. lina 27" required pattern="[A-Za-z]{2,25}">   
+                    </td>
+                    <td>
+                        <label for="adr">Adresse e-mail<span>*</span></label>
+                         <input type="email" id="adr" placeholder="Ex. lina@atlas. ma">   
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="mtp">Mot de passe<span>*</span></label>
+                        <input type="password" id="adr" placeholder="Ex. Atlas2027" requied pattern="[A-Za-z0-9]{8,16}">   
+                    </td>
+                    <td>
+                        <label for="adr">Code d'acces<span>*</span></label>
+                         <input type="code" id="cd" placeholder="Ex. 052841" required pattern="d{6}">   
+                    </td>
+                </tr>
+                 <tr>
+                   <td colspan="2"><input style="width: 10px;" type="checkbox" name="a" required>J'accepte les conditions d'utilisation *</td>
+                 </tr>    
+                 <tr>
+                    <td>
+                        <button id="btn1"  type="sumbit">Creer mon compte</button>
+                    </td>
+                     <td>
+                        <button id="btn2" type="reset">Reinitialiser</button>
+                    </td>
+                 </tr>
+            </table>
+        </form>
+    </main>
+</body>
+</html>
